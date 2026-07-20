@@ -1,0 +1,19 @@
+{
+  "name": "cypressauto",
+  "version": "1.0.0",
+  "description": "to learn automation  testing",
+  "license": "ISC",
+  "author": "Priyanshi",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cypress": "^15.12.0"
+  },
+  "devDependencies": {
+    "cypress-file-upload": "^5.0.8",
+    "cypress-mochawesome-reporter": "^4.0.2"
+  }
+}
